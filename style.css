@@ -1,0 +1,368 @@
+/* =========================
+   style.css (Part 2A)
+   Purple Birthday Theme
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#2e1065,#4c1d95,#6d28d9);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Loader */
+
+#loader{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#1b0038;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+#loader h1{
+    color:#fff;
+    font-size:38px;
+    animation:pulse 1.2s infinite;
+}
+
+@keyframes pulse{
+    50%{
+        transform:scale(1.08);
+    }
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:55px;
+    color:#f3e8ff;
+    text-shadow:0 0 20px #c084fc;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:22px;
+    color:#ede9fe;
+    max-width:700px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    background:#7c3aed;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px #c084fc;
+}
+
+/* Glass Cards */
+
+.card{
+    width:90%;
+    max-width:900px;
+    margin:80px auto;
+    padding:35px;
+    border-radius:25px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.15);
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+    animation:fadeUp .8s ease;
+}
+
+.hidden{
+    display:none;
+}
+
+.card h2{
+    text-align:center;
+    color:#f3e8ff;
+    margin-bottom:25px;
+    font-size:32px;
+}
+
+.card p,
+.card li{
+    font-size:18px;
+    line-height:1.8;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(60px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Cake */
+
+.cake{
+    width:220px;
+    margin:40px auto;
+}
+
+.candle{
+    width:12px;
+    height:70px;
+    background:white;
+    margin:auto;
+    position:relative;
+}
+
+.candle::after{
+    content:"";
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#f472b6;
+    position:absolute;
+    top:-15px;
+    left:-3px;
+    box-shadow:0 0 25px #ec4899;
+}
+
+.top{
+    width:220px;
+    height:60px;
+    background:#c084fc;
+    border-radius:15px;
+}
+
+.bottom{
+    width:220px;
+    height:90px;
+    background:#8b5cf6;
+    margin-top:5px;
+    border-radius:15px;
+}
+
+/* Gallery */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.4s;
+    border:2px solid #c084fc;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #c084fc;
+}
+/* Lists */
+
+ol,
+ul{
+    margin-left:25px;
+}
+
+li{
+    margin:10px 0;
+}
+
+/* Gift Box */
+
+#giftBox{
+    font-size:120px;
+    text-align:center;
+    cursor:pointer;
+    transition:.4s;
+    user-select:none;
+}
+
+#giftBox:hover{
+    transform:scale(1.15) rotate(8deg);
+}
+
+#giftMessage{
+    margin-top:20px;
+    text-align:center;
+    font-size:22px;
+    color:#f3e8ff;
+}
+
+/* Countdown */
+
+#countdown{
+    text-align:center;
+    font-size:36px;
+    font-weight:bold;
+    color:#d8b4fe;
+    margin-top:20px;
+}
+
+/* Audio */
+
+audio{
+    width:100%;
+    margin-top:20px;
+}
+
+/* Certificate */
+
+strong{
+    color:#e9d5ff;
+}
+
+/* Finale */
+
+#finale{
+    text-align:center;
+    padding:70px 30px;
+}
+
+#finale h1{
+    font-size:55px;
+    color:#f5d0fe;
+    text-shadow:0 0 25px #c084fc;
+}
+
+#fireworks{
+    margin-top:25px;
+}
+
+/* Floating Hearts */
+
+.hearts{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:1;
+}
+
+.hearts span{
+    position:absolute;
+    bottom:-50px;
+    color:#d8b4fe;
+    font-size:24px;
+    animation:floatUp 8s linear infinite;
+}
+
+@keyframes floatUp{
+
+0%{
+    transform:translateY(0) rotate(0deg);
+    opacity:1;
+}
+
+100%{
+    transform:translateY(-120vh) rotate(360deg);
+    opacity:0;
+}
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#8b5cf6;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#2e1065;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.card{
+    width:94%;
+    padding:25px;
+}
+
+.card h2{
+    font-size:26px;
+}
+
+.card p,
+.card li{
+    font-size:16px;
+}
+
+.gallery{
+    grid-template-columns:1fr;
+}
+
+.gallery img{
+    height:240px;
+}
+
+#giftBox{
+    font-size:90px;
+}
+
+#countdown{
+    font-size:28px;
+}
+
+#finale h1{
+    font-size:38px;
+}
+
+button{
+    width:100%;
+}
+
+}
